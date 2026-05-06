@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sprawdzanie liczb</title>
+    <script type="text/javascript">
+        function sprawdz()
+        {
+            let liczba = document.getElementById("pole").value;
+            
+            if (liczba== '') document.getElementById("wynik").innerHTML="podaj liczbe";
+            else if (liczba>0) document.getElementById("wynik").innerHTML="dodatnia"
+            else if (liczba<0) document.getElementById("wynik").innerHTML="ujemna";
+            else if (liczba == 0) document.getElementById("wynik").innerHTML="zero";                                   
+            else document.getElementById("wynik").innerHTML="to nie jest liczba"; 
+
+        }
+
+    </script>
+</head>
+<body>
+    <input type="text" id="pole"/>
+    <input type="submit" value="Sprawdz" onclick="sprawdz()"/> 
+
+    <div id="wynik"></div>
+</body>
+</html>
